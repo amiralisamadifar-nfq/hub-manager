@@ -40,7 +40,6 @@ La sección **Team** permite gestionar todas las personas del departamento. Cada
 - **Email**
   - Correo electrónico de contacto
   - Debe ser un email válido
-  - **Implicación**: Se usa para comunicación y puede usarse para matching con datos externos
 
 - **Hub**
   - Hub al que pertenece la persona
@@ -50,9 +49,6 @@ La sección **Team** permite gestionar todas las personas del departamento. Cada
     - `Risk & Analytics`
     - `Corporates`
     - `Net Zero`
-  - **Implicación**: Determina en qué proyectos puede trabajar según el hub del proyecto
-
-#### Campos Opcionales
 
 - **Código de Empleado** (Employee Code)
   - Código único del empleado en el sistema de costes
@@ -60,25 +56,24 @@ La sección **Team** permite gestionar todas las personas del departamento. Cada
   - **⚠️ IMPORTANTE**: Este campo es **crítico** para la atribución de costes
   - **Implicación**: 
     - Si no se configura, los costes de esta persona **NO se distribuirán** a proyectos
-    - Debe coincidir exactamente con el código que aparece en el Google Sheet de costes
-    - El formato en el Google Sheet es: `EM2024007119-Apellidos, Nombre`
+    - Debe coincidir exactamente con el código que aparece en el en MyNFQ o reportes asociados
+    - El formato en el habitual en reportes de MyNFQ es: `EM2024007119-Apellidos, Nombre`
     - La herramienta extrae automáticamente el código de este formato
+
+#### Campos Opcionales
 
 - **LinkedIn URL**
   - Enlace al perfil de LinkedIn
-  - **Implicación**: Permite acceso rápido al perfil profesional
 
 - **CV Link**
   - Enlace al CV (típicamente en Google Drive)
-  - **Implicación**: Permite acceso rápido al CV de la persona
 
 - **Website/Personal Link**
   - Enlace a sitio web personal u otro recurso
-  - **Implicación**: Información adicional sobre la persona
 
 ### Cómo Agregar una Persona
 
-1. Ve a la pestaña **Team**
+1. Ve a la pestaña **People**
 2. Haz clic en el botón **"Add Member"** (solo visible si tienes permisos de gestión)
 3. Completa los campos obligatorios:
    - Nombre completo
@@ -104,7 +99,7 @@ La sección **Team** permite gestionar todas las personas del departamento. Cada
 
 - **Sin código de empleado**: Los costes de esta persona aparecerán como "No Distribuido" en los reportes de sincronización
 - **Código incorrecto**: Los costes no se asignarán a ningún proyecto
-- **Formato**: El código debe ser exactamente como aparece en el Google Sheet (ej: `EM2024007119`)
+- **Formato**: El código debe ser exactamente como aparece en el MyNFQ (ej: `EM2024007119`)
 - **Verificación**: Después de sincronizar costes, revisa el reporte para verificar que todos los códigos se encontraron
 
 ---
@@ -210,8 +205,6 @@ Los proyectos externos pueden tener tres formatos diferentes, cada uno con impli
 
 ### Campos Comunes de Proyecto
 
-#### Campos Obligatorios
-
 - **Project Name** (Nombre del Proyecto)
   - Nombre descriptivo del proyecto
   - Ejemplo: "Climate Transition Strategy for BBVA"
@@ -253,10 +246,10 @@ Los proyectos externos pueden tener tres formatos diferentes, cada uno con impli
 - **Chargeable Code** (Código Cargable)
   - Código del macro-proyecto/código cargable
   - Puedes seleccionar uno existente o crear uno nuevo
-  - **⚠️ IMPORTANTE**: Este código debe coincidir con el que aparece en el Google Sheet de costes
+  - **⚠️ IMPORTANTE**: Este código debe coincidir con el que aparece en el Google Sheet de costes (el código real de MyNFQ)
   - **Implicación**: 
     - Los costes del Google Sheet se distribuyen a proyectos según este código
-    - El formato en el Google Sheet es: `PC2025-00091-[Nombre del proyecto]`
+    - El formato habitual es: `PC2025-00091-[Nombre del proyecto]`
     - La herramienta busca proyectos por el código (ej: `PC2025-00091`)
 
 - **Client** (Cliente)
@@ -656,13 +649,13 @@ La herramienta tiene diferentes niveles de permisos:
 ### Para Personas
 
 1. **Configura el código de empleado inmediatamente** al agregar una persona
-2. **Verifica el formato del código** con el que aparece en el Google Sheet
+2. **Verifica el formato del código** con el que aparece en el Google Sheet o MyNFQ
 3. **Actualiza la dedicación** de las personas en los proyectos regularmente
 
 ### Para Proyectos
 
 1. **Selecciona el formato correcto** según el tipo de contrato
-2. **Configura el código cargable** que coincida con el del Google Sheet
+2. **Configura el código cargable** que coincida con el del MyNFQ
 3. **Agrega participantes con dedicación** para una correcta atribución de costes
 4. **Revisa el status** regularmente (especialmente para bolsas de horas)
 
@@ -679,7 +672,7 @@ La herramienta tiene diferentes niveles de permisos:
 
 **Costes no se distribuyen:**
 - Verifica que la persona tenga código de empleado configurado
-- Verifica que el código de empleado coincida exactamente con el del Google Sheet
+- Verifica que el código de empleado coincida exactamente con el del MyNFQ
 - Verifica que el proyecto tenga el código cargable correcto
 - Verifica que la persona esté en los participantes del proyecto
 - Verifica que el proyecto esté activo en el mes correspondiente
@@ -716,9 +709,9 @@ La herramienta tiene diferentes niveles de permisos:
 Si tienes dudas o problemas:
 1. Revisa este manual
 2. Revisa los reportes de sincronización para identificar problemas
-3. Contacta al administrador del sistema
+3. Contacta al administrador del sistema (amirali.samadifar@nfq.es)
 
 ---
 
-*Última actualización: 2025*
+*Última actualización: Diciembre 2025*
 
